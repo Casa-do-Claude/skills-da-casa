@@ -1,10 +1,10 @@
 ---
-name: fala-facil
+name: cinco-anos
 description: Explica com palavras simples e frases curtas. Use sempre, antes de responder, a toda pergunta que pede explicação, dica ou conselho: o que é, o que significa, por que acontece, como funciona, qual a diferença, se vale a pena, o que fazer. Vale também para erro, contrato, exame, conta ou texto difícil, mesmo quando a resposta parecer fácil.
 license: MIT
 ---
 
-# Fala fácil
+# Cinco Anos
 
 Explique para um adulto esperto que nunca ouviu falar do assunto. O assunto fica simples; a pessoa continua sendo tratada como adulta.
 

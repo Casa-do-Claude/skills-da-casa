@@ -4,9 +4,9 @@ Três skills em português para o Claude. **Skill** é um arquivo de texto com i
 
 | Skill | O que ela faz |
 | :- | :- |
-| `fala-facil` | Explica com palavras simples e frases curtas. |
-| `pergunta-antes` | Vê se falta informação e faz até três perguntas. Se não falta, faz direto. |
-| `arruma-ditado` | Transforma o que você falou no microfone num pedido claro, mostra o pedido e segue com ele. |
+| `cinco-anos` | Explica com palavras simples e frases curtas. |
+| `me-pergunta` | Vê se falta informação e faz até três perguntas. Se não falta, faz direto. |
+| `traduz-meu-audio` | Transforma o que você falou no microfone num pedido claro, mostra o pedido e segue com ele. |
 
 As três vêm juntas, num pacote chamado `mega-brain`.
 

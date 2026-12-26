@@ -1,10 +1,10 @@
 ---
-name: pergunta-antes
+name: me-pergunta
 description: Confere se falta informação antes de começar. Use sempre, antes de responder, quando a pessoa pedir para fazer, escrever, criar, montar ou planejar alguma coisa, como texto, mensagem, anúncio, convite, currículo, plano, roteiro, planilha ou site. Vale mesmo quando o pedido parecer simples.
 license: MIT
 ---
 
-# Pergunta antes
+# Me Pergunta
 
 Antes de fazer, procure o que falta no pedido e que mudaria o resultado: para quem é, para que serve, os dados que só a pessoa sabe.
 

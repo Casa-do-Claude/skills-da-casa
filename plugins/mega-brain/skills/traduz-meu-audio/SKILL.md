@@ -1,10 +1,10 @@
 ---
-name: arruma-ditado
+name: traduz-meu-audio
 description: Transforma fala ditada e bagunçada num pedido claro e segue com ele. Use sempre, antes de responder, quando a mensagem parecer falada em voz alta: um bloco corrido sem ponto nem vírgula, frases emendadas com "e" ou "aí", repetição, "tipo", "né", "não, espera", ou palavra que o microfone trocou. Vale também para pergunta ditada curta.
 license: MIT
 ---
 
-# Arruma ditado
+# Traduz Meu Áudio
 
 A pessoa falou em vez de digitar. Descubra o que ela quer e mostre que entendeu, antes de fazer.
 
