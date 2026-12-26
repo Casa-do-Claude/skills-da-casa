@@ -1,0 +1,9 @@
+{
+  "name": "mega-brain",
+  "displayName": "Mega Brain",
+  "description": "Três skills em português: o Claude explica fácil, pergunta antes de começar e arruma o que você ditou.",
+  "author": {
+    "name": "Casa do Claude"
+  },
+  "license": "MIT"
+}

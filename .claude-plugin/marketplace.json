@@ -1,0 +1,14 @@
+{
+  "name": "casa-do-claude",
+  "description": "Skills em português da Casa do Claude, para quem não é da área de tecnologia.",
+  "owner": {
+    "name": "Casa do Claude"
+  },
+  "plugins": [
+    {
+      "name": "mega-brain",
+      "source": "./plugins/mega-brain",
+      "description": "Três skills: o Claude explica fácil, pergunta antes de começar e arruma o que você ditou."
+    }
+  ]
+}
